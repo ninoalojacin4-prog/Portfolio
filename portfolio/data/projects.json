@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "title": "Grade Calculator",
+    "description": "Computes the average of quiz scores and shows PASSED or FAILED.",
+    "tech": ["HTML", "CSS", "JavaScript"]
+  },
+  {
+    "id": 2,
+    "title": "Sari-Sari Store Inventory",
+    "description": "A C program that tracks stock and warns when an item is running low.",
+    "tech": ["C"]
+  },
+  {
+    "id": 3,
+    "title": "Barangay Clinic Website",
+    "description": "A simple multi-page website with an appointment form.",
+    "tech": ["HTML", "CSS", "PHP"]
+  }
+]
+
+
+
